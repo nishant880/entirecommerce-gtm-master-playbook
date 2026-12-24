@@ -44,7 +44,7 @@ If you've been running marketing through a mix of Notion docs, Slack threads, on
 
 ## What the AI GTM Master Playbook Actually Is
 
-**The short version.** A portable kit. Drop it into your main Claude Code project and ask Claude to set it up for your business. You get a working replica of the system we use to run go-to-market for Incred Golf, Riyanika, and other DTC clients at EntireCommerce AI. Ten function-areas. Thirty-five sub-playbooks. One weekly master manager. All grounded in a single `CLAUDE.md` business brief Claude reads on every session start.
+**The short version.** A portable kit. Drop it into your main Claude Code project and ask Claude to set it up for your business. You get a working replica of the system we use to run go-to-market for DTC clients at EntireCommerce AI. Ten function-areas. Thirty-five sub-playbooks. One weekly master manager. All grounded in a single `CLAUDE.md` business brief Claude reads on every session start.
 
 **Best for.** Premium DTC brands. AOV £500+ or 2x category median. Founder-led. US, UK, or English-speaking European markets. Established brands with trading history, or pre-launch brands getting ready to ship.
 
